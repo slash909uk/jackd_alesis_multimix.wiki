@@ -20,7 +20,7 @@ Since the MultiMix runs it's own clock, there is a need to sync the Jack audio s
 
 When working with a DAW, Jack can report the interface latency to allow the DAW to correct for any recording lag. This does indeed work with Ardour and this adapter code will estimate and report it's latency to other jack clients. You should get results within 2-3ms automatically without having to edit/slip the recorded track.
 
-##Caveats
+## Caveats
 
 This software is NOT for the [FX series mixers](https://www.alesis.com/products/view/multimix-8-usb-fx) - they are class compliant stereo audio only, no adapters required.
 
